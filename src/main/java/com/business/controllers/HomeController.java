@@ -42,10 +42,5 @@ public class HomeController
 		return "About";
 	}
 
-	@GetMapping("/login")
-	public String login(Model model)
-	{
-		model.addAttribute("adminLogin",new AdminLogin());
-		return "Login";
-	}
+	
 }
